@@ -1,0 +1,76 @@
+services:
+  family-parcel-hub:
+    build: .
+    image: family-parcel-hub:0.1.0
+    container_name: family-parcel-hub
+    command: ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "18766", "--no-access-log", "--no-proxy-headers"]
+    restart: unless-stopped
+    user: "1000:1000"
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpu_shares: 512
+    pids_limit: 128
+    ports:
+      - "18766:18766"
+    environment:
+      TZ: Asia/Shanghai
+      HUB_DATA_DIR: /data
+      HUB_ALLOW_LOCAL_SETUP: "0"
+      HUB_TRUSTED_LAN_CIDRS: "${HUB_TRUSTED_LAN_CIDRS:-}"
+      HUB_TRUSTED_LAN_HOSTS: "${HUB_TRUSTED_LAN_HOSTS:-}"
+      HUB_SYNC_INTERVAL: "900"
+      HUB_PUBLIC_ORIGIN: "${HUB_PUBLIC_ORIGIN:-}"
+      HUB_MOBILE_REPORT_DIR: "${HUB_MOBILE_REPORT_DIR:-}"
+      HUB_MOBILE_VIEW_URL: "${HUB_MOBILE_VIEW_URL:-}"
+      HUB_BROWSER_URL: http://parcel-browser:18767
+      HUB_BROWSER_KEY_FILE: /browser-control/rpc.key
+    volumes:
+      - ./data:/data
+      - ./app:/app/app:ro
+      - ./data/browser-control:/browser-control:ro
+    depends_on:
+      parcel-browser:
+        condition: service_healthy
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:18766/api/health',timeout=5)"]
+      interval: 30s
+      timeout: 7s
+      retries: 3
+      start_period: 30s
+  parcel-browser:
+    build: ./browser-worker
+    image: family-parcel-browser:0.1.31
+    pull_policy: build
+    container_name: family-parcel-browser
+    restart: unless-stopped
+    user: "1000:1000"
+    init: true
+    shm_size: 512m
+    mem_limit: 2g
+    memswap_limit: 2g
+    cpus: 1.5
+    pids_limit: 256
+    environment:
+      TZ: Asia/Shanghai
+      HOME: /home/pwuser
+      BROWSER_WORKER_PORT: "18767"
+      BROWSER_CONTROL_DIR: /control
+      BROWSER_PROFILE_DIR: /profiles
+    # Private Compose network only. Do not publish worker, CDP or VNC ports.
+    volumes:
+      - ./data/browser-control:/control
+      - ./data/browser-profiles:/profiles
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:18767/healthz').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 7s
+      retries: 3
+      start_period: 30s

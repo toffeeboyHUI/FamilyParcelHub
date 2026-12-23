@@ -1,0 +1,38 @@
+/* Quiet notebook details around genuine pickup information. */
+body{
+  background-color:#fff9f0;
+  background-image:radial-gradient(circle at calc(100% + 25px) 170px,transparent 0 130px,#f5e6d163 131px 145px,transparent 146px),radial-gradient(ellipse at -50px 95%,#dfefe75c,transparent 350px);
+  background-attachment:fixed;
+}
+#application{position:relative;isolation:isolate}
+#application::before,#application::after{content:"";position:fixed;pointer-events:none;z-index:-1;background:#dbc5a34d;clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%)}
+#application::before{width:17px;height:17px;right:32px;top:142px;transform:rotate(12deg)}
+#application::after{width:10px;height:10px;right:71px;top:175px;background:#b7d8c54d;transform:rotate(-8deg)}
+.pickup-home-card{position:relative;border-radius:24px;border-color:#e3e7d9;background:#fffefc;box-shadow:0 7px 20px #795b2b08;isolation:isolate}
+.pickup-home-card::before{content:"";position:absolute;pointer-events:none;width:43px;height:12px;top:-5px;right:24px;transform:rotate(6deg);background:#fbe2c9bf;border:1px solid #ffffffbf;border-radius:3px}
+.pickup-location-group:nth-of-type(even) .pickup-home-card::before{background:#d8eee3cc;transform:rotate(-6deg)}
+.pickup-item{display:flex;gap:10px;align-items:center;min-width:0;margin:0 0 11px}
+.pickup-item-sticker{display:inline-flex;align-items:center;justify-content:center;flex:0 0 29px;width:29px;height:29px;background:#fff0d9;border:1px solid #f2dfc0;border-radius:9px;color:#a17840;transform:rotate(-5deg)}
+.pickup-item-sticker>svg{width:20px;height:20px;stroke-width:1.6}
+.pickup-item-title{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:.9375rem;font-weight:550;line-height:1.5;min-width:0;margin:0;color:#365644;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.pickup-item-unknown .pickup-item-title{font-size:.875rem;font-weight:400;color:#6c7c6e}
+.pickup-item-unknown .pickup-item-sticker{background:#f6f6ef;border-color:#e8e8da;color:#879277}
+.pickup-home-card .pickup-panel{background:#ebf7ee;border-radius:18px;box-shadow:inset 0 1px #ffffffa6}
+.pickup-home-card .pickup-panel.pickup-retained{background:#fff0ee;box-shadow:none}
+.pickup-home-card .pickup-code{font-size:clamp(36px,3.5vw,46px);font-weight:800;line-height:1.2;letter-spacing:1px}
+.pickup-home-actions{border-top:1px dashed #dbe5d7;padding-top:10px}
+.pickup-home-actions .secondary{border-radius:13px;background:#f2f8f1}
+.pickup-home-actions .secondary:first-child{background:#eaf6ed;color:#1e6b50;border-color:#d8e9d9}
+.pickup-status-line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.pickup-status-line p{min-width:0}
+.pickup-status-line .text-button{white-space:nowrap}
+.pickup-label,.pickup-home-actions button,.pickup-home-toolbar>p,.missing-pickup-codes>summary,.pickup-history-link,.segmented>button,.settings-card h3,.diagnostics-card>summary,.section-actions>button,.pickup-item-unknown .pickup-item-title{font-family:'Family Parcel Rounded UI',"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+@media(max-width:760px){
+  body{background-image:radial-gradient(circle at calc(100% + 80px) 140px,transparent 0 140px,#f5e6d14a 141px 153px,transparent 154px),radial-gradient(ellipse at -65px 96%,#dfefe740,transparent 250px)}
+  #application::before{width:12px;height:12px;right:20px;top:110px}#application::after{width:7px;height:7px;right:49px;top:134px}
+  .pickup-home-toolbar{margin-bottom:10px}.pickup-home-toolbar>p{margin-bottom:7px}.pickup-status-line{margin-bottom:6px}.pickup-location-group>h2{margin-bottom:7px}
+  .pickup-home-card{padding:15px;border-radius:24px}.pickup-home-identity{margin-bottom:8px}
+  .pickup-item{margin-bottom:9px;gap:9px}.pickup-item-sticker{flex-basis:27px;width:27px;height:27px;border-radius:8px}.pickup-item-title{font-size:.9375rem;line-height:1.45}
+  .pickup-home-card .pickup-panel{min-height:110px;padding:12px 8px;gap:4px}.pickup-home-card .pickup-panel.pickup-retained{min-height:133px}.pickup-home-card .pickup-code{font-size:39px;line-height:1.2}.pickup-home-meta{margin-top:9px}
+}
+@media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}

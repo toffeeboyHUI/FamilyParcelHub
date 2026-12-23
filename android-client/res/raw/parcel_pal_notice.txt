@@ -1,0 +1,10 @@
+Parcel Pal - Family Parcel Hub original generated interface illustration
+
+Generated on 2026-10-24 using the built-in OpenAI image generation tool for
+Family Parcel Hub. No external reference image was used. The transparent
+PNG is bundled byte-identically in the web and Android clients, with display
+scaling only. It is separate from the Microsoft Fluent UI Emoji illustrations;
+the Fluent UI Emoji MIT notice does not describe this generated asset.
+
+SHA-256: 55b7f1f2139789cdbc3714dab70e8f3d7008925e33bb67026463e7349d6dbabb
+Full generation prompt and project usage: docs/原创包裹插画.md

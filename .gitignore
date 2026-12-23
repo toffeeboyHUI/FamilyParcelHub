@@ -1,0 +1,27 @@
+# Local data and credentials
+.env
+.env.*
+!.env.example
+.venv/
+data/
+work/
+outputs/
+vendor/
+*.log
+*.db
+*.sqlite*
+*.pyc
+__pycache__/
+.pytest_cache/
+node_modules/
+browser-worker/profiles/
+browser-worker/control/
+android-client/build/
+android-client/buildtools/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.pfx

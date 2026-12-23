@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.familyparcel.qa" android:versionCode="1" android:versionName="1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="全家取件合成验收" />
+    <instrumentation android:name="com.familyparcel.app.QaInstrumentation" android:targetPackage="com.familyparcel.app" android:functionalTest="true" />
+</manifest>

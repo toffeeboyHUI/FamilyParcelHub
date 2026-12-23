@@ -1,0 +1,227 @@
+/* Product hierarchy: codes first, intervention second, evidence on demand. */
+:root{--ink:#182b40;--muted:#64748b;--accent:#087f75;--border:#dde5ed;--surface:#fff;--danger:#b4233f;--warning:#9a620b}
+body{color:var(--ink);background:#f2f5f9;background-image:radial-gradient(ellipse at 95% 0%,#e7eff8 0,transparent 52%)}
+main{max-width:1480px;padding-top:28px}.app-header{margin-bottom:22px}.page-heading h1{color:var(--ink);font-weight:800;letter-spacing:-.035em}.page-heading .muted{color:#64748b}
+.sidebar{background:#142b40;border:0;color:#c8d4df}.sidebar .brand{color:#fff}.sidebar .brand small,.sidebar-bottom,.sidebar-bottom small{color:#a8bbcb}.sidebar .brand-icon{background:#26455a}.sidebar .nav-item{color:#b9c9d6;border-radius:12px}.sidebar .nav-item.active{background:#fff;color:#173b4d;box-shadow:0 4px 14px #0b1f3220}.sidebar .nav-item:hover{background:#28465b;color:white}.sidebar .nav-item.active:hover{background:#fff;color:#173b4d}
+button{transition:background .16s,box-shadow .16s,transform .12s}button:active:not(:disabled){transform:scale(.97)}button:focus-visible,summary:focus-visible{outline:3px solid #4789bf;outline-offset:3px}.primary{background:var(--accent);box-shadow:0 3px 8px #087f751c}.secondary{background:#fff;border:1px solid var(--border);color:#36516a;box-shadow:none}
+.pickup-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px}.pickup-overview>div{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px 16px}.pickup-overview span{font-size:14px;color:#607086}.pickup-overview strong{font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums;color:#163b54}.pickup-overview small{font-size:13px;margin-left:5px;font-weight:500;color:#607086}.pickup-overview .is-urgent{border-color:#edb5bf;background:#fff1f3}.pickup-overview .is-urgent strong,.pickup-overview .is-urgent span{color:var(--danger)}
+.place-chip{background:#fff;border:1px solid #dce5ee;box-shadow:none;color:#405a70}.place-chip.selected{background:#173d52;color:#fff;border-color:#173d52}.pickup-location-group>h2{background:transparent!important;border:0!important;border-bottom:1px solid #d7e1e9!important;border-radius:0!important;padding:12px 2px!important;color:#203e54!important;font-size:17px;gap:8px}.pickup-location-group>h2 small{color:#607086!important;font-size:13px}.pickup-location-group .place-manage-link{color:#64748b;font-size:13px}
+.pickup-home-card{background:#fff!important;border:1px solid #dbe4ec!important;border-radius:18px!important;padding:15px!important;box-shadow:0 3px 14px #253b5207!important}.pickup-home-card:before,.pickup-home-card:after{display:none!important}.pickup-home-item{font-weight:650;color:#263d52;font-size:15px;line-height:1.5;margin:5px 0 12px}.pickup-home-code-box{background:#eef7f4!important;border:1px solid #cee4df!important;border-radius:13px!important;padding:12px!important}.pickup-home-code{font-size:clamp(30px,3.7vw,49px)!important;line-height:1.15!important;letter-spacing:.025em!important;color:#075f58;font-variant-numeric:tabular-nums}.pickup-home-footer{margin-top:10px;font-size:13px;color:#66788a}.pickup-source-button{font-size:13px;color:#66788a;line-height:1.4}.pickup-source-note{font-size:13px!important;margin:7px 0 0!important;line-height:1.5!important}
+.pickup-home-card:has(.pickup-attention),.pickup-home-card:has(.locker-overdue){border-color:#eac0c9!important}.pickup-home-card .pickup-panel-retained,.pickup-home-card .pickup-home-code-box.retained,.pickup-home-card .pickup-home-retained{background:#fff0f3!important;border-color:#d57e91!important;color:#a32342!important}
+.phone-card{padding:18px!important;border:1px solid var(--border)!important;border-radius:18px!important;background:#fff!important;box-shadow:0 3px 14px #203a5106!important}.family-card-summary{margin:10px 0!important;align-items:center}.family-parcel-stats{gap:16px!important}.family-parcel-stats button{display:flex;align-items:baseline;gap:7px;min-height:44px;padding:0!important;background:transparent!important}.family-parcel-stats span{font-size:13px;color:#657a8c}.family-parcel-stats strong{font-size:25px!important;color:#087f75}.family-card-manage{font-size:13px!important;color:#62788c}
+.family-platform-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important;margin-top:10px!important}.family-platform-button{min-height:62px!important;padding:9px 6px!important;display:flex!important;flex-direction:column!important;align-items:center;justify-content:center;gap:5px!important;border:1px solid #e2e9ef!important;border-radius:11px!important;background:#f7f9fc!important;box-shadow:none!important}.family-platform-button.success{background:#f7f9fc!important;color:#50677b!important}.family-platform-button .pill{font-size:14px;font-weight:650;padding:0!important;background:transparent!important}.family-platform-button>span:last-child{font-size:12px!important;line-height:1.35}.family-platform-button.success>span:last-child:before{content:' ';display:inline-block;width:5px;height:5px;background:#228575;border-radius:50%;margin-right:5px;vertical-align:middle}.family-platform-button.danger{background:#fff0f3!important;border-color:#e5b0bd!important;color:#ac2e4b!important}.family-platform-button.warning{background:#fff7e8!important;border-color:#ead5a7!important;color:#8e611a!important}
+.family-query-problems{margin-top:10px}.family-query-problem{min-height:44px!important;padding:10px 12px!important;font-size:14px!important;border-radius:10px!important;background:#fff1f3!important;color:#ac2d49!important;border:1px solid #e9bfca!important}.family-unconfirmed{margin:10px 0!important;border:1px solid #e3dbca!important;background:#fcf9f1!important;border-radius:8px;padding:0 10px!important;color:#7c642d!important;font-size:13px!important}.family-unconfirmed summary{cursor:pointer;min-height:40px;align-content:center;line-height:1.5}.family-unconfirmed p{line-height:1.5;margin:0 0 10px}.family-shared-query-note{font-size:13px!important;color:#50647a!important;line-height:1.5!important}.family-scope-note{font-size:13px;color:#485f77;margin:8px 0}.family-filter-bar{border-bottom:1px solid var(--border);padding-bottom:10px;margin-bottom:15px}.family-organize-bar{gap:8px}
+.missing-pickup-codes,.unconfirmed-pickups{background:#fff!important;border-color:#dbe4ec!important}.missing-pickup-codes>summary,.unconfirmed-pickups>summary{font-size:14px!important;color:#665b42!important}.source-evidence,.pickup-evidence,.order-flow{background:#f8fafc!important;border-color:#e0e7ee!important}.event-time,.query-time{font-variant-numeric:tabular-nums}
+@media(max-width:760px){main{padding:18px 14px 90px!important}.app-header{margin-bottom:15px}.page-heading h1{font-size:27px}.page-heading .muted{font-size:13px}.sidebar{background:#fff!important;border-top:1px solid #dfe6ee!important}.sidebar .nav-item{color:#6c7f8e!important}.sidebar .nav-item.active{background:#e6f2ef!important;color:#0d6d65!important;box-shadow:none}.pickup-overview{gap:7px;margin:10px 0 14px}.pickup-overview>div{display:block;padding:10px 11px;border-radius:12px}.pickup-overview span{display:block;font-size:12px;line-height:1.45}.pickup-overview strong{display:block;font-size:25px;margin-top:5px}.pickup-home-card{padding:11px!important;border-radius:15px!important}.pickup-home-code{font-size:clamp(25px,7.8vw,43px)!important}.pickup-home-item{font-size:14px}.phone-card{padding:14px!important}.family-platform-grid{gap:6px!important}.family-platform-button{min-height:60px!important}.family-platform-button .pill{font-size:13px}.family-platform-button>span:last-child{font-size:12px!important}.family-card-manage{font-size:12px!important}.family-filter-bar .hint{font-size:12px}}
+@media(prefers-reduced-motion:reduce){button{transition:none!important}button:active{transform:none!important}}
+
+.pickup-home-card .pickup-panel{background:#eef7f4!important;border:1px solid #cee4df!important;border-radius:13px!important;padding:12px!important}.pickup-home-card .pickup-panel .pickup-code{font-size:clamp(30px,3.7vw,49px)!important;line-height:1.18!important;color:#075f58;letter-spacing:.025em;font-variant-numeric:tabular-nums}.pickup-home-card .pickup-panel.pickup-retained{background:#fff0f3!important;border-color:#d57e91!important}.pickup-home-card .pickup-panel.pickup-retained .pickup-code{color:#a32342!important}.pickup-item-title{font-size:15px!important;color:#263d52!important;line-height:1.5!important;font-weight:650!important}.pickup-home-card .pickup-item{margin:5px 0 10px!important}.pickup-attention{color:#a32342!important;font-weight:750!important}.pickup-only-card .pickup-panel .pickup-code{font-size:clamp(29px,4vw,52px)!important}
+@media(max-width:760px){.pickup-home-card .pickup-panel .pickup-code{font-size:clamp(25px,7.8vw,43px)!important}.pickup-item-title{font-size:14px!important}}
+
+.app-header{background:#fff!important;border:1px solid #dce5ee!important;box-shadow:0 3px 14px #203c5205!important}.family-organize-bar{display:flex!important;align-items:center!important;flex-wrap:wrap!important}.family-organize-bar>label{flex:1 1 220px!important}.family-organize-bar>button,.family-organize-bar>.family-tools{flex:0 0 auto!important;grid-column:auto!important}.family-tools>summary{padding:10px 14px!important;background:#fff!important;border:1px solid #dce5ee!important;border-radius:10px!important;min-height:44px;align-content:center}.page-heading::after{width:38px!important;height:38px!important}.page-heading{padding-right:44px!important}
+@media(max-width:760px){.page-heading{padding-right:0!important}.page-heading::after{display:none!important}.page-heading h1{font-size:25px!important;white-space:nowrap}.family-organize-bar>label{flex-basis:100%!important}.family-organize-bar>button{flex:1 1 auto!important}.family-organize-bar>.family-tools{flex:0 0 auto!important}}
+
+/* Optional artwork reserves space; codes remain the primary content. */
+.pickup-item-with-image{display:flex;align-items:center;gap:10px;min-height:48px}.pickup-product-thumbnail{flex:0 0 48px;width:48px;height:48px;object-fit:contain;background:#f1f5f9;border-radius:8px}.pickup-item-with-image .pickup-item-title{flex:1;min-width:0}
+
+/* Two-column codes fit their own panel, including narrow phone screens. */
+#application #pickup-list[data-layout="double"] .pickup-home-card .pickup-panel{min-height:78px!important;container-type:inline-size}
+#application #pickup-list[data-layout="double"] .pickup-home-card .pickup-panel .pickup-code{font-size:22px!important;white-space:nowrap;word-break:normal;overflow-wrap:normal;letter-spacing:-.035em!important}
+@supports(font-size:1cqw){#application #pickup-list[data-layout="double"] .pickup-home-card .pickup-panel .pickup-code{font-size:clamp(16px,20cqw,48px)!important}}
+#application #pickup-list .pickup-only-long .pickup-panel .pickup-code,
+#application #pickup-list .pickup-code-long .pickup-panel .pickup-code,
+#application #pickup-list[data-layout="double"] .pickup-only-long .pickup-panel .pickup-code,
+#application #pickup-list[data-layout="double"] .pickup-code-long .pickup-panel .pickup-code {
+  font-size: clamp(19px, 6vw, 34px) !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Keep phone first screen for parcels; totals duplicate the filter summary. */
+@media(max-width:760px){.pickup-overview{display:none}.pickup-place-chips{margin:6px 0!important;padding:4px 0!important;min-height:44px!important}.pickup-home-card .pickup-source-note{display:none}.pickup-location-group{margin-bottom:16px!important}.pickup-location-group>h2{margin-bottom:8px!important;padding:8px 0!important}}
+
+/* Keep pickup mode and the manual fallback together. */
+#application .pickup-mode-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-bottom: 8px;
+}
+#application .pickup-mode-row .pickup-mode-switch {
+  margin: 0;
+}
+#application #manual-pickup-add {
+  min-height: 44px;
+}
+
+/* Identity and status hierarchy shared by family, pickup and logistics views. */
+.phone-card.has-query-issue {
+  border-color: #e4c7ce !important;
+}
+.family-person-heading {
+  align-items: flex-start;
+}
+.family-person-heading > .text-button {
+  flex: none;
+  min-height: 44px;
+  margin-top: -5px;
+}
+.family-identity, .family-person-heading > .family-identity {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.family-identity h3 {
+  margin: 0 !important;
+  color: #1b3045 !important;
+  font-size: clamp(18px, 1.65vw, 22px) !important;
+  font-weight: 720 !important;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.family-identity .phone-number {
+  margin: 0;
+  color: #345469;
+  font-size: 17px !important;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .025em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.family-note {
+  margin: 9px 0 0;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: #edf1f7;
+  color: #42566c;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+p.family-note, .family-note summary {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.family-note-label {
+  flex: none;
+  color: #4a5171;
+  font-weight: 700;
+}
+.family-note-fold {
+  padding-block: 0;
+}
+.family-note-fold summary {
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.family-note-fold summary::-webkit-details-marker {
+  display: none;
+}
+.family-note-preview {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.family-note-toggle {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 3px 3px 0;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.family-note-fold[open] .family-note-preview {
+  visibility: hidden;
+}
+.family-note-fold[open] .family-note-toggle {
+  transform: rotate(225deg);
+}
+.family-note-fold > p {
+  margin: 0;
+  padding-bottom: 9px;
+  white-space: pre-wrap;
+}
+.family-modal-profile {
+  margin: 0 0 14px;
+  padding: 0 0 13px;
+  border-bottom: 1px solid #dce5ee;
+}
+.family-card-summary .family-parcel-stats button:first-child {
+  background: #eaf5f0;
+  color: #16554e;
+}
+.family-platform-button.connected,
+.family-platform-button.idle {
+  color: #405970 !important;
+}
+.family-platform-button.connected > span:last-child {
+  color: #276354 !important;
+}
+.family-platform-button[data-login="expired"] {
+  background: #fff0f2 !important;
+  border-color: #e9bec8 !important;
+  color: #8e2438 !important;
+}
+.family-platform-button[data-login="verification"],
+.family-platform-button[data-login="unconfirmed"],
+.family-platform-button.review {
+  background: #fff7e8 !important;
+  border-color: #ead5a7 !important;
+  color: #785416 !important;
+}
+@media (hover: hover) {
+  .family-platform-button:hover:not(:disabled) {
+    border-color: #8caab6 !important;
+  }
+  .family-note summary:hover .family-note-label {
+    text-decoration: underline;
+    text-underline-offset: .22em;
+  }
+}
+.parcel-identity {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.parcel-identity > strong {
+  color: #253d51;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+}
+.parcel-number {
+  color: #4b6379;
+  font-size: 13px;
+  font-weight: 530;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
+  overflow-wrap: anywhere;
+}
+.pickup-home-card > .parcel-identity {
+  margin-bottom: 6px;
+}
+.parcel-facts {
+  align-items: start;
+}
+.parcel-facts .parcel-waybill {
+  color: #4a6074;
+}
+.detail-summary > .parcel-identity {
+  margin: 7px 0;
+}
+.detail-location {
+  margin: 2px 0 9px;
+  color: #435b70;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
